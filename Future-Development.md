@@ -1,5 +1,3 @@
-# Future Development Plans
-
 This page outlines the planned future refactoring and development steps for the TPG CLI.
 
 ### Goals
